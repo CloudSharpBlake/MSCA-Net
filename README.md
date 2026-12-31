@@ -1,2 +1,3 @@
-# liver-lesion-seg-csr-mscl
-Code implementation for liver lesion segmentation from CT using a 3D U-Net with CSR-Attention and Multi-Scale Contrastive Learning (MSCL).
+# MSCA-Net
+Code availability
+This repository currently contains the project description only. We will release the training code here upon acceptance of the manuscript.
